@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageHero";
-import { StatsSection } from "@/components/home/StatsSection";
-import { TeamSection } from "@/components/home/TeamSection";
-import { TestimonialsSection } from "@/components/home/TestimonialsSection";
+// import { StatsSection } from "@/components/home/StatsSection";
+// import { TeamSection } from "@/components/home/TeamSection";
+// import { TestimonialsSection } from "@/components/home/TestimonialsSection";
 import { processSteps, site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -98,9 +98,9 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <StatsSection />
-      <TeamSection />
-      <TestimonialsSection />
+      {/* <StatsSection /> */}
+      {/* <TeamSection /> */}
+      {/* <TestimonialsSection /> */}
     </>
   );
 }
