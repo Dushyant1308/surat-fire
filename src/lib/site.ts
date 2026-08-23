@@ -17,7 +17,6 @@ export const navLinks = [
   { href: "/", label: "Home" },
   { href: "/about/", label: "About Us" },
   { href: "/services/", label: "Services" },
-  { href: "/projects/", label: "Projects" },
   { href: "/contact/", label: "Contact" },
 ] as const;
 
@@ -117,20 +116,6 @@ export const industries = [
   "Designing & Consulting Projects",
   "MEP Projects",
   "Tendering Work",
-] as const;
-
-export const projects = [
-  { name: "LUXURIA", detail: "BUSINESS HUB", type: "Commercial" },
-  { name: "GREEN SIGNATURE", detail: "SHOPPERS", type: "Commercial" },
-  { name: "RE BOUNCE", detail: "SURAT", type: "Commercial" },
-  { name: "WOOP", detail: "SURAT", type: "Commercial" },
-  { name: "KIA", detail: "SHOWROOMS & SERVICE CENTER", type: "Commercial" },
-  { name: "GIA", detail: "SURAT", type: "Commercial" },
-  { name: "AIRLINES", detail: "INDIGO, SPICEJET, AIR INDIA", type: "Commercial" },
-  { name: "L & T ENERGY", detail: "POWER", type: "Commercial" },
-  { name: "RADIO MIRCHI", detail: "FM", type: "Commercial" },
-  { name: "LIC", detail: "CORPORATE HOUSE", type: "Commercial" },
-  { name: "HAPPY EXCELLIANCIA", detail: "RESIDENCE BUILDINGS", type: "Residential" },
 ] as const;
 
 export const stats = [
